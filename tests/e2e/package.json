@@ -1,0 +1,12 @@
+{
+  "name": "ml-prediction-platform-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "screenshots": "CAPTURE_SCREENSHOTS=1 playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}
